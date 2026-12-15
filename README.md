@@ -1,4 +1,3 @@
-ecommerce-backend
 Backend di una applicazione ecommerce per la vendita e gestione di prodotti. Sviluppato con le seguenti tecnologie:
 
     Java 17
@@ -7,8 +6,7 @@ Backend di una applicazione ecommerce per la vendita e gestione di prodotti. Svi
     Spring Security + JWT
     MySQL
     Maven
-
-ecommerce-frontend
+    
 Frontend di una applicazione ecommerce per la vendita e gestione prodotti. Sviluppato con le seguenti tecnologie:
 
     React
